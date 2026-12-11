@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mia by Tanishq: rings and earrings experiments</title>
-<meta name="claude:search" content="A client-facing proposal of six conversion experiments for the rings and earrings pages of a fine jewellery website, plus one on hold. Each experiment leads with the current numbers, then the current state of the site, the proposed change, what should improve and how it will be measured. Clean white report with large figures and a berry accent.">
+<meta name="claude:search" content="A client-facing proposal of six conversion experiments for the rings and earrings pages of a fine jewellery website, plus one idea to explore. Each experiment leads with the current numbers, then the current state of the site, the proposed change, what should improve and how it will be measured. Clean white report with large figures and a berry accent.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -73,7 +73,7 @@ footer{border-top:1px solid var(--line)}
 <header class="band cover"><div class="wrap">
   <p class="eyebrow">Mia by Tanishq · Prepared by Troopod · December 2026</p>
   <h1>Rings and earrings: proposed experiments</h1>
-  <p class="lede">Six experiments for more ring and earring shoppers to add to bag and come back, plus three quick fixes. Each one is built on Mia's GA4 data and a check of the live site on 11 Dec 2026.</p>
+  <p class="lede">Six experiments for more ring and earring shoppers to add to bag and come back, plus one idea to explore and three quick fixes. Each one is built on Mia's GA4 data and a check of the live site on 11 Dec 2026.</p>
   <div class="stats">
     <div class="stat"><b>94.5%</b><span>of views on the 6 most-viewed store-only pieces came from Meta ads</span></div>
     <div class="stat"><b>34,608</b><span>people landed from ads on 6 pieces they couldn't buy online</span></div>
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--line)}
 </div></header>
 
 <nav class="scroll">
-  <a href="#summary">Summary</a><a href="#e1">1. Ads to store-only</a><a href="#e2">2. Ad landing</a><a href="#e3">3. Price chips</a><a href="#e4">4. Size guide</a><a href="#e5">5. Similar pieces</a><a href="#e6">6. WhatsApp</a><a href="#hold">On hold</a><a href="#fixes">Quick fixes</a><a href="#notes">Notes</a>
+  <a href="#summary">Summary</a><a href="#e1">1. Ads to store-only</a><a href="#e2">2. Ad landing</a><a href="#e3">3. Price chips</a><a href="#e4">4. Size guide</a><a href="#e5">5. Similar pieces</a><a href="#e6">6. WhatsApp</a><a href="#hold">To explore</a><a href="#fixes">Quick fixes</a><a href="#notes">Notes</a>
 </nav>
 
 <section class="band" id="summary"><div class="wrap">
@@ -98,7 +98,7 @@ footer{border-top:1px solid var(--line)}
       <tr><td class="n">4</td><td><a href="#e4">A clean, working ring size guide next to the size picker</a></td><td>Ring product page, size guide</td><td>4.47% open the size guide; they add to bag at 4.98%. The calculator input is broken today</td><td>Add-to-bag on ring pages</td></tr>
       <tr><td class="n">5</td><td><a href="#e5">"Similar to what you viewed" row for returning visitors</a></td><td>Home page</td><td>Returning shoppers add to bag 1.4–2x more than new ones</td><td>Add-to-bag of returning visitors</td></tr>
       <tr><td class="n">6</td><td><a href="#e6">WhatsApp retargeting and price-drop alerts</a></td><td>WhatsApp, product page, bag</td><td>Only about 10% of earring bag-adders reach checkout</td><td>Shoppers brought back, orders</td></tr>
-      <tr><td class="n" style="color:var(--mute)">Hold</td><td><a href="#hold">Couple band pair page</a></td><td>Couple band listing</td><td>6 buyers in the period, too few to read</td><td>Needs a product answer first</td></tr>
+      <tr><td class="n" style="color:var(--mute)">Explore</td><td><a href="#hold">Personalised couple band combos</a></td><td>Couple band page, couple listing, home page</td><td>24% open a second couple band; 29.8% of their bags reach checkout</td><td>Couple band orders</td></tr>
     </tbody>
   </table>
 </div></section>
@@ -226,13 +226,15 @@ footer{border-top:1px solid var(--line)}
 </div></section>
 
 <section class="band exp" id="hold"><div class="wrap">
-  <div class="exp-head"><span class="num" style="color:var(--mute)">On hold</span><h2>Couple band pair page</h2><span class="scope">Rings</span></div>
+  <div class="exp-head"><span class="num" style="color:var(--mute)">To explore</span><h2>Personalised couple band combos</h2><span class="scope">Rings</span></div>
   <div class="body">
-    <div class="lead"><b>24%</b><p>of couple-band viewers open a second couple-band page.</p><div class="vs">6 buyers (8 units) on phone in the period, too few to read.</div></div>
+    <div class="lead"><b>24%</b><p>of couple-band viewers open a second couple-band page.</p><div class="vs">Once added to bag, 29.8% of couple bands reach checkout, about 2x other rings (16%).</div></div>
     <div class="blocks">
-      <div class="blk"><h3>Current state</h3><p>Some listings say "his and her" or "pair of rings", so one unit may already be both rings. GA4 can't tell a second design from the partner's band.</p></div>
-      <div class="blk"><h3>Question for Mia</h3><p class="q">Does one couple band listing include both rings, or are they bought separately? And do most shoppers buy the pair or one band?</p></div>
-      <div class="blk"><h3>What the answer decides</h3><ul><li>Sold as one listing: make "both rings included" clear, with two size pickers.</li><li>Sold separately: a pair page to add both bands together.</li><li>Most buy one band: we drop it.</li></ul></div>
+      <div class="blk"><h3>Current state</h3><ul><li>Each couple band is sold as a single ring (confirmed by Mia on 11 Dec). A couple has to find and buy the partner's band separately.</li><li>Couple bands add to bag at 0.89% when in stock, against 1.58% for other in-stock rings.</li><li>Only 6 shoppers bought couple bands on phone in the period (8 units), too few to read buying patterns from GA4.</li></ul></div>
+      <div class="blk"><h3>Why it's worth exploring</h3><ul><li>Shoppers browse more than one band, and those who do add to bag move on to checkout at twice the ring rate. The interest is there; the pair is hard to put together.</li><li>Mia agreed on the call to explore combos.</li></ul></div>
+      <div class="blk prop"><h3>The idea</h3><p>Ready-made pairs (his and her bands, also matched across collections), and combos suggested from what the shopper browses, for example a shopper who has viewed 2–3 couple bands is shown pairs built around those bands.</p></div>
+      <div class="blk where"><h3>Where it could go</h3><ul><li><span class="pg">Couple band product page</span>Under the price: "Complete the pair" with the matching band and a second size picker.</li><li><span class="pg">Couple rings listing</span>Combo tiles showing both bands together, mixed in with single bands.</li><li><span class="pg">Home page</span>For shoppers who viewed 2 or more couple bands, a row of suggested pairs.</li></ul></div>
+      <div class="blk"><h3>To explore before this becomes an experiment</h3><ul><li>Which bands are bought together: Mia's order data or Einstein's co-buy recipe.</li><li>How a pair is added and priced: one combo item or two items added together.</li><li>Sizes: two size pickers, one for each partner.</li><li>Whether combos are hand-picked by Mia's team, rule-based (same collection, same metal), or built from each shopper's browsing.</li></ul></div>
     </div>
   </div>
 </div></section>
@@ -250,7 +252,7 @@ footer{border-top:1px solid var(--line)}
 <footer class="band" id="notes"><div class="wrap">
   <h2>Notes</h2>
   <div style="margin-top:16px">
-    <div class="blk"><h3>What we need from Mia</h3><ul><li>BigQuery export, to follow single shopper paths</li><li>Which store-only pieces will not come back online (Experiment 1)</li><li>Which campaign ad 689967605919 belongs to (2.9–5.2% add-to-bag)</li><li>Couple bands: one or both rings per listing (on hold item)</li></ul></div>
+    <div class="blk"><h3>What we need from Mia</h3><ul><li>BigQuery export, to follow single shopper paths</li><li>Which store-only pieces will not come back online (Experiment 1)</li><li>Which campaign ad 689967605919 belongs to (2.9–5.2% add-to-bag)</li><li>Which couple bands are bought together (couple band combos)</li></ul></div>
   </div>
   <p class="note" style="margin-top:22px">Source: Mia's GA4 property, read-only, and a check of the live site on 11 Dec 2026 (phone view). Phone data, 20 Oct to 8 Dec 2026, unless marked. Experiment 1 uses 20 Oct to 29 Nov and 4 to 10 Dec. "Last 28 days" means 13 Nov to 10 Dec, all devices. Views count page views, not people, unless "people" is stated. Add-to-bag = share of viewers who added to bag. Outside results are from the brands' own published tests.</p>
 </div></footer>
